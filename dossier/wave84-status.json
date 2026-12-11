@@ -1,0 +1,9 @@
+{
+  "job": "MATERNAL-POSTPARTUM",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-puerperal-uterine-involution-myometrial-contraction-lochia-cavity-and-pelvic-floor-recovery-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Day-one immediate and six-week postpartum teaching states registered to the same external-os datum. Includes dimensional uterine involution, contrast between a finite endometrial cavity crop and the independently patent recovery canal, posterior placental-site relief and schematic interlaced myometrial paths, and source-derived pelvic-floor recovery controls.",
+  "openScope": "Synthetic cohort-calibrated scale. The uterine cavity crop and separately open canal preserve compartment identity around an unmodelled cervical transition. Stage-to-stage deformation is an authored comparator. Perfusion, lochia flow, physiological hemostasis, patient-specific floor recovery and clinical validation remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave70\\maternal-postpartum-uterus-r2"
+}
